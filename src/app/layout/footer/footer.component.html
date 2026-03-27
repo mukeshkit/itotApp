@@ -1,0 +1,119 @@
+<footer class="footer">
+    <div class="footer-top">
+      <div class="footer-grid">
+  
+        <!-- About College -->
+        <div class="footer-col">
+          <div class="footer-logo">
+            <div class="footer-logo-circle">GIT</div>
+            <div>
+              <h3>Gyandeep Institute</h3>
+              <p>of Technology</p>
+            </div>
+          </div>
+          <p class="footer-desc">
+            Established in 1998, GIT is a premier technical institute committed to excellence in education,
+            research, and innovation. Shaping future engineers and leaders.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-btn fb" aria-label="Facebook">
+              <mat-icon>facebook</mat-icon>
+            </a>
+            <a href="#" class="social-btn tw" aria-label="Twitter">
+              <span class="x-icon">𝕏</span>
+            </a>
+            <a href="#" class="social-btn ig" aria-label="Instagram">
+              <mat-icon>photo_camera</mat-icon>
+            </a>
+            <a href="#" class="social-btn li" aria-label="LinkedIn">
+              <mat-icon>work</mat-icon>
+            </a>
+            <a href="#" class="social-btn yt" aria-label="YouTube">
+              <mat-icon>play_circle</mat-icon>
+            </a>
+          </div>
+        </div>
+  
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a routerLink="/home">🏠 Home</a></li>
+            <li><a routerLink="/about">ℹ️ About College</a></li>
+            <li><a routerLink="/administration">👔 Administration</a></li>
+            <li><a routerLink="/programs">📚 Programs Offered</a></li>
+            <li><a routerLink="/students">🎓 Student Corner</a></li>
+            <li><a routerLink="/contact">📞 Contact Us</a></li>
+            <li><a routerLink="/login">🔐 Student Login</a></li>
+          </ul>
+        </div>
+  
+        <!-- Important Links -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Important Links</h4>
+          <ul class="footer-links">
+            <li><a href="#">📝 Online Admission</a></li>
+            <li><a href="#">📊 Exam Results</a></li>
+            <li><a href="#">📄 Syllabus Download</a></li>
+            <li><a href="#">📅 Academic Calendar</a></li>
+            <li><a href="#">💼 Placement Cell</a></li>
+            <li><a href="#">🏛️ AKTU Portal</a></li>
+            <li><a href="#">📋 Fee Structure</a></li>
+            <li><a href="#">🏆 Scholarship Info</a></li>
+          </ul>
+        </div>
+  
+        <!-- Contact & Visitor Counter -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Contact Us</h4>
+          <div class="contact-block">
+            <div class="contact-item">
+              <mat-icon>location_on</mat-icon>
+              <span>NH-19, Kanpur Road, Lucknow, Uttar Pradesh - 226028</span>
+            </div>
+            <div class="contact-item">
+              <mat-icon>phone</mat-icon>
+              <span>+91-512-2345678 / 2345679</span>
+            </div>
+            <div class="contact-item">
+              <mat-icon>email</mat-icon>
+              <span>info&#64;git.edu.in</span>
+            </div>
+            <div class="contact-item">
+              <mat-icon>schedule</mat-icon>
+              <span>Mon–Sat: 9:00 AM – 5:00 PM</span>
+            </div>
+          </div>
+  
+          <!-- Visitor Counter -->
+          <div class="visitor-counter">
+            <h5>👁️ Visitor Statistics</h5>
+            <div class="visitor-stats">
+              <div class="visitor-stat">
+                <span class="visitor-count">{{ totalVisitors | number }}</span>
+                <span class="visitor-label">Total Visitors</span>
+              </div>
+              <div class="visitor-divider"></div>
+              <div class="visitor-stat">
+                <span class="visitor-count">{{ todayVisitors }}</span>
+                <span class="visitor-label">Today's Visitors</span>
+              </div>
+            </div>
+          </div>
+        </div>
+  
+      </div>
+    </div>
+  
+    <mat-divider class="footer-divider"></mat-divider>
+  
+    <div class="footer-bottom">
+      <p>© {{ currentYear }} Gyandeep Institute of Technology. All Rights Reserved.</p>
+      <p class="footer-bottom-links">
+        <a href="#">Privacy Policy</a> &nbsp;|&nbsp;
+        <a href="#">Terms of Use</a> &nbsp;|&nbsp;
+        <a href="#">Sitemap</a> &nbsp;|&nbsp;
+        <a href="#">RTI</a>
+      </p>
+    </div>
+  </footer>

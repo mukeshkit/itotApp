@@ -1,0 +1,284 @@
+<div class="home-wrapper">
+
+    <!-- ===== IMAGE SLIDER ===== -->
+    <section class="slider-section">
+      <div class="slider-container">
+        <div class="slide" [style.background]="slides[currentSlide].bg">
+          <div class="slide-content">
+            <div class="slide-icon">{{ slides[currentSlide].icon }}</div>
+            <h2 class="slide-title">{{ slides[currentSlide].title }}</h2>
+            <h3 class="slide-subtitle">{{ slides[currentSlide].subtitle }}</h3>
+            <p class="slide-desc">{{ slides[currentSlide].desc }}</p>
+            <div class="slide-actions">
+              <button mat-raised-button class="slide-btn-primary" routerLink="/about">
+                <mat-icon>info</mat-icon> Know More
+              </button>
+              <button mat-stroked-button class="slide-btn-secondary" routerLink="/contact">
+                <mat-icon>contact_mail</mat-icon> Contact Us
+              </button>
+            </div>
+          </div>
+          <div class="slide-decoration">
+            <div class="deco-circle c1"></div>
+            <div class="deco-circle c2"></div>
+            <div class="deco-circle c3"></div>
+          </div>
+        </div>
+  
+        <!-- Arrows -->
+        <button class="slider-arrow left" (click)="prevSlide()">
+          <mat-icon>chevron_left</mat-icon>
+        </button>
+        <button class="slider-arrow right" (click)="nextSlide()">
+          <mat-icon>chevron_right</mat-icon>
+        </button>
+  
+        <!-- Dots -->
+        <div class="slider-dots">
+          <button
+            *ngFor="let slide of slides; let i = index"
+            class="dot"
+            [class.active]="i === currentSlide"
+            (click)="goToSlide(i)">
+          </button>
+        </div>
+      </div>
+  
+      <!-- Stats bar -->
+      <div class="stats-bar">
+        <div class="stat-item">
+          <span class="stat-number">25+</span>
+          <span class="stat-label">Years of Excellence</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">2400+</span>
+          <span class="stat-label">Students Enrolled</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">200+</span>
+          <span class="stat-label">Expert Faculty</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">98%</span>
+          <span class="stat-label">Placement Rate</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">500+</span>
+          <span class="stat-label">Companies Visited</span>
+        </div>
+      </div>
+    </section>
+  
+    <!-- ===== ABOUT COLLEGE ===== -->
+    <section class="section about-section">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="section-badge">About Us</span>
+          <h2 class="section-title">Welcome to <span class="highlight">GIT</span></h2>
+          <p class="section-subtitle">Nurturing talent, inspiring excellence since 1998</p>
+        </div>
+  
+        <div class="about-grid">
+          <!-- College Description -->
+          <div class="about-text">
+            <h3>Gyandeep Institute of Technology</h3>
+            <p>
+              Established in 1998, Gyandeep Institute of Technology (GIT) is a premier technical institution
+              affiliated to Dr. A.P.J. Abdul Kalam Technical University (AKTU), Lucknow. Accredited with
+              <strong>'A' Grade by NAAC</strong>, GIT stands as a beacon of quality technical education in
+              Uttar Pradesh.
+            </p>
+            <p>
+              With state-of-the-art infrastructure, experienced faculty, and a strong industry connect,
+              GIT has produced thousands of successful engineers and professionals who are making their
+              mark across India and the world.
+            </p>
+  
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <mat-icon style="color:#f5a623">verified</mat-icon>
+                <span>NAAC Accredited 'A' Grade</span>
+              </div>
+              <div class="highlight-item">
+                <mat-icon style="color:#f5a623">verified</mat-icon>
+                <span>NBA Accredited Programs</span>
+              </div>
+              <div class="highlight-item">
+                <mat-icon style="color:#f5a623">verified</mat-icon>
+                <span>ISO 9001:2015 Certified</span>
+              </div>
+              <div class="highlight-item">
+                <mat-icon style="color:#f5a623">verified</mat-icon>
+                <span>AICTE Approved Institution</span>
+              </div>
+            </div>
+  
+            <button mat-raised-button class="primary-btn" routerLink="/about">
+              Read More <mat-icon>arrow_forward</mat-icon>
+            </button>
+          </div>
+  
+          <!-- Director / Principal Card -->
+          <div class="director-card">
+            <mat-card class="director-mat-card">
+              <div class="director-header">
+                <div class="director-avatar">
+                  <span>DR</span>
+                </div>
+                <div class="director-info">
+                  <h4>Dr. Rajesh Kumar Sharma</h4>
+                  <p>Director & Principal</p>
+                  <p class="director-qual">Ph.D. (IIT Kanpur) | M.Tech (IIT Delhi)</p>
+                </div>
+              </div>
+              <mat-divider></mat-divider>
+              <div class="director-message">
+                <mat-icon class="quote-icon">format_quote</mat-icon>
+                <p>
+                  "Education is not just about acquiring knowledge — it's about building character,
+                  fostering innovation, and preparing young minds to face the challenges of tomorrow.
+                  At GIT, we are committed to providing world-class education that shapes future leaders."
+                </p>
+                <span class="message-label">— Director's Message</span>
+              </div>
+              <div class="director-stats">
+                <div class="d-stat">
+                  <strong>30+</strong>
+                  <span>Years Exp.</span>
+                </div>
+                <div class="d-stat">
+                  <strong>50+</strong>
+                  <span>Publications</span>
+                </div>
+                <div class="d-stat">
+                  <strong>8</strong>
+                  <span>Patents</span>
+                </div>
+              </div>
+            </mat-card>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+    <!-- ===== LATEST NEWS & EVENTS ===== -->
+    <section class="section news-section">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="section-badge">Updates</span>
+          <h2 class="section-title">Latest <span class="highlight">News & Events</span></h2>
+          <p class="section-subtitle">Stay updated with what's happening at GIT</p>
+        </div>
+  
+        <div class="news-grid">
+          <mat-card
+            *ngFor="let item of news"
+            class="news-card"
+            [style.border-left-color]="item.color">
+            <mat-card-content>
+              <div class="news-top">
+                <span class="news-badge" [style.background]="item.color">{{ item.category }}</span>
+                <span class="news-date">
+                  <mat-icon>event</mat-icon> {{ item.date }}
+                </span>
+              </div>
+              <h4 class="news-title">{{ item.title }}</h4>
+              <p class="news-desc">{{ item.desc }}</p>
+              <a class="news-link" href="#">Read More <mat-icon>arrow_forward</mat-icon></a>
+            </mat-card-content>
+          </mat-card>
+        </div>
+      </div>
+    </section>
+  
+    <!-- ===== DEPARTMENTS / CLASS-WISE ARCHITECTURE ===== -->
+    <section class="section dept-section">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="section-badge">Academics</span>
+          <h2 class="section-title">Our <span class="highlight">Departments</span></h2>
+          <p class="section-subtitle">Explore our diverse range of engineering and management programs</p>
+        </div>
+  
+        <div class="dept-grid">
+          <mat-card
+            *ngFor="let dept of departments"
+            class="dept-card"
+            [style.border-top-color]="dept.color">
+            <mat-card-content>
+              <div class="dept-icon-wrap" [style.background]="dept.bg">
+                <span class="dept-icon">{{ dept.icon }}</span>
+              </div>
+              <div class="dept-code" [style.color]="dept.color">{{ dept.code }}</div>
+              <h4 class="dept-name">{{ dept.name }}</h4>
+              <div class="dept-footer">
+                <span class="dept-students">
+                  <mat-icon>group</mat-icon> {{ dept.students }} Students
+                </span>
+                <a class="dept-link" [style.color]="dept.color" routerLink="/programs">
+                  View <mat-icon>arrow_forward</mat-icon>
+                </a>
+              </div>
+            </mat-card-content>
+          </mat-card>
+        </div>
+      </div>
+    </section>
+  
+    <!-- ===== GALLERY ===== -->
+    <section class="section gallery-section">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="section-badge">Gallery</span>
+          <h2 class="section-title">Campus <span class="highlight">Gallery</span></h2>
+          <p class="section-subtitle">A glimpse into life at Gyandeep Institute of Technology</p>
+        </div>
+  
+        <mat-grid-list cols="3" rowHeight="220px" gutterSize="16px" class="gallery-grid">
+          <mat-grid-tile
+            *ngFor="let item of galleryItems; let i = index"
+            [colspan]="i === 0 ? 2 : 1"
+            [rowspan]="i === 0 ? 2 : 1"
+            class="gallery-tile">
+            <div class="gallery-item" [style.background]="'linear-gradient(135deg,' + item.color + ', ' + item.color + 'aa)'">
+              <div class="gallery-overlay">
+                <mat-icon class="gallery-icon">photo_camera</mat-icon>
+                <span class="gallery-caption">{{ item.caption }}</span>
+              </div>
+            </div>
+          </mat-grid-tile>
+        </mat-grid-list>
+      </div>
+    </section>
+  
+    <!-- ===== IMPORTANT LINKS ===== -->
+    <section class="section links-section">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="section-badge">Quick Access</span>
+          <h2 class="section-title">Important <span class="highlight">Links</span></h2>
+          <p class="section-subtitle">Quick access to essential student resources</p>
+        </div>
+  
+        <div class="links-grid">
+          <a
+            *ngFor="let link of importantLinks"
+            [routerLink]="link.url.startsWith('/') ? link.url : null"
+            [href]="link.url.startsWith('/') ? null : link.url"
+            class="link-card"
+            [style.--link-color]="link.color">
+            <div class="link-icon-wrap" [style.background]="link.color + '18'">
+              <mat-icon [style.color]="link.color">{{ link.icon }}</mat-icon>
+            </div>
+            <span class="link-label">{{ link.label }}</span>
+            <mat-icon class="link-arrow" [style.color]="link.color">arrow_forward</mat-icon>
+          </a>
+        </div>
+      </div>
+    </section>
+  
+  </div>

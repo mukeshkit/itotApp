@@ -1,0 +1,35 @@
+<nav class="navbar">
+    <div class="nav-inner">
+      <!-- Desktop Nav -->
+      <div class="nav-links desktop-nav">
+        <ng-container *ngFor="let item of navItems">
+          <a
+            class="nav-link"
+            [routerLink]="item.route"
+            routerLinkActive="active"
+            [routerLinkActiveOptions]="{ exact: item.route === '/home' }">
+            <mat-icon>{{ item.icon }}</mat-icon>
+            {{ item.label }}
+          </a>
+        </ng-container>
+      </div>
+  
+      <!-- Mobile hamburger -->
+      <button class="hamburger" mat-icon-button (click)="toggleMobileMenu()">
+        <mat-icon>{{ mobileMenuOpen ? 'close' : 'menu' }}</mat-icon>
+      </button>
+    </div>
+  
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" [class.open]="mobileMenuOpen">
+      <a
+        *ngFor="let item of navItems"
+        class="mobile-link"
+        [routerLink]="item.route"
+        routerLinkActive="active"
+        (click)="mobileMenuOpen = false">
+        <mat-icon>{{ item.icon }}</mat-icon>
+        {{ item.label }}
+      </a>
+    </div>
+  </nav>

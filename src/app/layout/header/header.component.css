@@ -1,0 +1,167 @@
+.header-wrapper {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+  }
+  
+  .college-header {
+    background: linear-gradient(135deg, #0a2342 0%, #1a3a6b 50%, #0a2342 100%) !important;
+    height: auto !important;
+    padding: 10px 0 !important;
+  }
+  
+  .header-inner {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  
+  .logo-circle {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #f5a623, #e8890a);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid rgba(255,255,255,0.3);
+    flex-shrink: 0;
+    box-shadow: 0 4px 15px rgba(245,166,35,0.4);
+  }
+  
+  .logo-text {
+    color: #fff;
+    font-size: 22px;
+    font-weight: 900;
+    font-family: 'Georgia', serif;
+    letter-spacing: 1px;
+  }
+  
+  .college-info {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .college-name {
+    color: #fff;
+    font-size: 22px;
+    font-weight: 700;
+    margin: 0;
+    font-family: 'Georgia', serif;
+    line-height: 1.2;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+  }
+  
+  .college-tagline {
+    color: rgba(255,255,255,0.75);
+    font-size: 11.5px;
+    margin: 4px 0 0;
+    font-style: italic;
+    letter-spacing: 0.3px;
+  }
+  
+  .header-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+  }
+  
+  .contact-info {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .info-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: rgba(255,255,255,0.85);
+    font-size: 13px;
+  }
+  
+  .info-item mat-icon {
+    font-size: 16px;
+    width: 16px;
+    height: 16px;
+    color: #f5a623;
+  }
+  
+  .login-btn {
+    background: linear-gradient(135deg, #f5a623, #e8890a) !important;
+    color: #fff !important;
+    font-weight: 600 !important;
+    border-radius: 24px !important;
+    padding: 4px 18px !important;
+    font-size: 13px !important;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  
+  .login-btn mat-icon {
+    font-size: 18px !important;
+    width: 18px !important;
+    height: 18px !important;
+  }
+  
+  /* Ticker */
+  .ticker-bar {
+    background: #f5a623;
+    color: #0a2342;
+    padding: 7px 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    overflow: hidden;
+    font-size: 13px;
+    font-weight: 500;
+  }
+  
+  .ticker-label {
+    font-weight: 700;
+    white-space: nowrap;
+    background: #0a2342;
+    color: #f5a623;
+    padding: 2px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+  }
+  
+  .ticker-content {
+    overflow: hidden;
+    flex: 1;
+  }
+  
+  .ticker-content span {
+    display: inline-block;
+    animation: ticker 30s linear infinite;
+    white-space: nowrap;
+  }
+  
+  @keyframes ticker {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+  }
+  
+  @media (max-width: 768px) {
+    .college-name { font-size: 16px; }
+    .college-tagline { display: none; }
+    .contact-info { display: none; }
+    .logo-circle { width: 54px; height: 54px; }
+    .logo-text { font-size: 16px; }
+  }
